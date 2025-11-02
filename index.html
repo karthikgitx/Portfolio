@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Karthik S — 3D Portfolio Book</title>
+
+    <!-- BoxIcons -->
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- External Style -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="wrapper">
+      <div class="cover cover-left"></div>
+      <div class="cover cover-right"></div>
+
+      <div class="book">
+        <!-- profile page -->
+        <div class="book-page page-left">
+          <div class="profile-page">
+            <img src="./portfolio.png" alt="Profile Logo" />
+            <h1>Karthik S</h1>
+            <h3>Full Stack Developer</h3>
+
+            <div class="social-media">
+              <a href="mailto:karthiksunil519@gmail.com"><i class="bx bx-envelope"></i></a>
+              <a href="https://www.linkedin.com/in/karthiks519" target="_blank"><i class="bx bxl-linkedin-square"></i></a>
+              <a href="https://github.com/karthikgitx" target="_blank"><i class="bx bxl-github"></i></a>
+            </div>
+
+            <p>
+              Computer Science graduate skilled in full-stack development, AI
+              integration, and problem-solving, with a track record of
+              delivering innovative, real-world solutions. Proficient in C, C++,
+              Python, PHP, and Java, with strong expertise in web development
+              (HTML, CSS, JavaScript, Bootstrap, React, Django). Experienced in MySQL and Flutter, 
+              with additional knowledge in Machine Learning for intelligent applications.
+            </p>
+
+            <div class="btn-box">
+              <a href="my resume.pdf" class="btn" download="my resume.pdf">Download CV</a>
+              <a href="#contact" class="btn contact-me">Contact Me!</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- page 1 & 2 -->
+        <div class="book-page page-right turn" id="turn-1">
+          <!-- page 1 (Internships) -->
+          <div class="page-front">
+            <h1 class="title">Internships</h1>
+
+            <div class="workeduc-box">
+              <div class="workeduc-content">
+                <span class="year"
+                  ><i class="bx bxs-calendar"></i> June 2025 – Present</span
+                >
+                <h3>Full-Stack Development Intern — Kompetenzen Technologies</h3>
+                <p>
+                  Developing full-stack web applications using React, Node.js, and MySQL. 
+                  Collaborating with the team to design, implement, and optimize front-end and back-end features. 
+                  Gaining hands-on experience with API integration, responsive UI design, and database management.
+                </p>
+              </div>
+
+              <div class="workeduc-content">
+                <span class="year"
+                  ><i class="bx bxs-calendar"></i> Jan 2025 – Apr 2025</span
+                >
+                <h3>Software Development Intern — Trinity Software Technologies</h3>
+                <p>
+                  Developed an AI-based facial recognition system with real-time alerts for Alzheimer’s patient care. 
+                  Implemented full-stack solutions integrating Python (front-end) and MySQL (back-end). 
+                  Acquired experience in database integration and healthcare-focused applications.
+                </p>
+              </div>
+            </div>
+
+            <span class="number-page">1</span>
+
+            <span class="nextprev-btn" data-page="turn-1">
+              <i class="bx bx-chevron-right"></i>
+            </span>
+          </div>
+
+          <!-- page 2 (Education) -->
+          <div class="page-back">
+            <h1 class="title">Education</h1>
+
+            <div class="workeduc-box">
+              <div class="workeduc-content">
+                <span class="year"><i class="bx bxs-calendar"></i> May 2025</span>
+                <h3>B.Sc. Computer Science — National College, Ambalathara, Trivandrum</h3>
+              </div>
+
+              <div class="workeduc-content">
+                <span class="year"><i class="bx bxs-calendar"></i> March 2021</span>
+                <h3>Higher Secondary (Science) — Sacred Heart Public School, Kottayam</h3>
+              </div>
+
+              <div class="workeduc-content">
+                <span class="year"><i class="bx bxs-calendar"></i> March 2019</span>
+                <h3>SSLC — Kuriakose Elias English Medium School, Kottayam</h3>
+              </div>
+            </div>
+
+            <span class="number-page">2</span>
+            <span class="nextprev-btn back" data-page="turn-1">
+              <i class="bx bx-chevron-left"></i>
+            </span>
+          </div>
+        </div>
+
+        <!-- page 3 & 4 -->
+        <div class="book-page page-right turn" id="turn-2">
+          <!-- page 3 (Projects) -->
+          <div class="page-front">
+            <h1 class="title">Projects</h1>
+
+            <div class="workeduc-box">
+
+              <div class="workeduc-content">
+                <h3>Freelance Hub</h3>
+                <p>Created a platform connecting freelancers and clients across various industries using HTML, CSS, JavaScript, PHP, MySQL.</p>
+              </div>
+
+              <div class="workeduc-content">
+                <h3>Intelligent Face Recognition for Alzheimer’s Care</h3>
+                <p>AI-powered system to detect and alert when patients wander beyond safe zones — HTML, CSS, JS, Python, MySQL.</p>
+              </div>
+
+              <div class="workeduc-content">
+                <h3>Workout Tracker Web Application</h3>
+                <p>Developed in React to log workouts, track progress, and set fitness goals. Includes offline support via localStorage.</p>
+              </div>
+
+              <div class="workeduc-content">
+                <h3>Weather Application</h3>
+                <p>React app using OpenWeather API to display live weather data (temperature, humidity, wind speed).</p>
+              </div>
+            </div>
+
+            <span class="number-page">3</span>
+
+            <span class="nextprev-btn" data-page="turn-2">
+              <i class="bx bx-chevron-right"></i>
+            </span>
+          </div>
+
+          <!-- page 4 (Skills) -->
+          <div class="page-back">
+            <h1 class="title">Skills</h1>
+
+            <div class="skills-box">
+              <div class="skills-content">
+                <h3>Programming Languages</h3>
+                <div class="content">
+                  <span><i class="bx bx-code"></i> C</span>
+                  <span><i class="bx bx-code"></i> C++</span>
+                  <span><i class="bx bxl-python"></i> Python</span>
+                  <span><i class="bx bxl-php"></i> PHP</span>
+                  <span><i class="bx bxl-java"></i> Java</span>
+                </div>
+              </div>
+
+              <div class="skills-content">
+                <h3>Web Development</h3>
+                <div class="content">
+                  <span><i class="bx bxl-html5"></i> HTML</span>
+                  <span><i class="bx bxl-css3"></i> CSS</span>
+                  <span><i class="bx bxl-javascript"></i> JavaScript</span>
+                  <span><i class="bx bxl-bootstrap"></i> Bootstrap</span>
+                  <span><i class="bx bxl-react"></i> React</span>
+                  <span><i class="bx bxl-django"></i> Django</span>
+                  <span><i class="bx bx-data"></i> MySQL</span>
+                </div>
+              </div>
+
+            </div>
+
+            <span class="number-page">4</span>
+            <span class="nextprev-btn back" data-page="turn-2">
+              <i class="bx bx-chevron-left"></i>
+            </span>
+          </div>
+        </div>
+
+        <!-- page 5 & 6 -->
+        <div class="book-page page-right turn" id="turn-3">
+          <!-- page 5 (Soft Skills) -->
+          <div class="page-front">
+            <h1 class="title">Soft Skills</h1>
+
+            <div class="workeduc-box">
+              <div class="workeduc-content">
+                  <p>Effective Communication & Presentation</p>
+              </div>
+            </div>
+            <div class="workeduc-box">
+              <div class="workeduc-content">
+                  <p>Adaptability & Quick Learning</p>
+              </div>
+            </div>
+            <div class="workeduc-box">
+              <div class="workeduc-content">
+                  <p>Time Management & Organization</p>
+              </div>
+            </div>
+            <div class="workeduc-box">
+              <div class="workeduc-content">
+                  <p>Leadership & Team Collaboration</p>
+              </div>
+            </div>
+            <div class="workeduc-box">
+              <div class="workeduc-content">
+                  <p>Critical Thinking & Problem-Solving</p>
+              </div>
+            </div>
+
+            <span class="number-page">5</span>
+            <span class="nextprev-btn" data-page="turn-3">
+              <i class="bx bx-chevron-right"></i>
+            </span>
+          </div>
+
+          <!-- page 6 (Contact) -->
+          <div class="page-back" id="contact">
+            <h1 class="title">Contact Me!</h1>
+
+            <div class="contact-box">
+              <p><i class="bx bx-envelope"></i> karthiksunil519@gmail.com</p>
+              <p><i class="bx bx-phone"></i> 8590664254</p>
+              <p><i class="bx bxl-linkedin-square"></i> <a href="https://www.linkedin.com/in/karthiks519" target="_blank">linkedin.com/in/karthiks519</a></p>
+              <p><i class="bx bxl-github"></i> <a href="https://github.com/karthikgitx" target="_blank">github.com/karthikgitx</a></p>
+            </div>
+
+            <span class="number-page">6</span>
+            <span class="nextprev-btn back" data-page="turn-3">
+              <i class="bx bx-chevron-left"></i>
+            </span>
+
+            <a href="#" class="back-profile">
+              <p>Profile</p>
+              <i class="bx bxs-user"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+  </body>
+</html>
